@@ -12,7 +12,7 @@ You will probably notice the **same projects with different dates from 42 Campus
 
 I love play rol videogames, and history and fantasy books, such as:
 - 📚 Books from **Brandon Sanderson** or **Simon Scarrow**
-- 🎮 Videogames like **Bauldur's Gate III** or **Monster Hunter saga**
+- 🎮 Videogames like **Baldur's Gate III** or **Monster Hunter saga**
 
 <br>
 
