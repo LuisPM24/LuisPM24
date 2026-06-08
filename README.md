@@ -12,21 +12,21 @@
 
 ***Programmer Analyst***
 
-I'm a Programmer Analyst, a Computer Engineering Student from [UOC University](https://www.uoc.edu) and, also, a Student from [42 Málaga](https://www.42malaga.com/).
+I'm a Programmer Analyst, a Computer Engineering student at [UOC University](https://www.uoc.edu) and, also, a student at [42 Málaga](https://www.42malaga.com/).
 
 <img src="https://skillicons.dev/icons?i=c,python,php,laravel,html,css,javascript,powershell,bash&theme=dark"/>
 
 <div align="center">
 
-## Proyects
+## Projects
 
 <div align="left">
 
-These are some of my most important proyects:
+These are the main projects I have been working on recently:
 
-- [`Libft`](https://github.com/LuisPM24/libft_2026): A C library that contains a lot of useful functions.
-- [`Minishell`](https://github.com/LuisPM24/minishell): This proyect has been done by me and my partner [Marco](https://github.com/Marco-sins). It consist on our own terminal that executes any order, redirection or pipe.
-- [`Push Swap`](https://github.com/LuisPM24/push_swap): This proyect has been done by me and my partner [Susana](https://github.com/sucamchi-lab). It's an number sorter algorithm. It recives an amount of integer numbers and sorts them from smaller to bigger.
+- [`Libft`](https://github.com/LuisPM24/libft_2026): A static library coded in C that reimplements the standard C library.
+- [`Minishell`](https://github.com/LuisPM24/minishell): This project has been done by me and my partner [Marco](https://github.com/Marco-sins). It consist of our own terminal that executes any command, redirection and pipe.
+- [`Push Swap`](https://github.com/LuisPM24/push_swap): This project has been done by me and my partner [Susana](https://github.com/sucamchi-lab). It's an number sorter algorithm. It recives an amount of integer numbers and sorts them from smaller to bigger.
 
 <div align="center">
 
