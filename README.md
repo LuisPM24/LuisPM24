@@ -38,7 +38,7 @@ These are some of my most important proyects:
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lpalominomoron@gmail.com)
 
 <img src="https://komarev.com/ghpvc/?username=LuisPM24&label=Profile%20views&color=2FBA97&style=for-the-badge&logo=star" alt="LuisPM24"/>
-<a href="https://github.com/sucamchi-lab">
+<a href="https://github.com/luispm24">
   <img src="https://img.shields.io/badge/GitHub-luispm24-2FBA97?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
