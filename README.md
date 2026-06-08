@@ -1,27 +1,48 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&height=300&color=gradient&customColorList=2&text=Luis%20Palomino%20Morón&animation=fadeIn&desc=Programmer%20Analyst%20|%20Web%20Developer%20|%20Student%20at%2042%20Málaga&descAlignY=65" style="margin: 0 auto">
+  <br>
+  <br>
+  <h1>
+    <img width="30" src="./assets/blob-wave.gif">
+    Welcome to my Github! 
+    <img width="30" src="./assets/shipit.png">
+  </h1>
+<div/>
+<div align="left">
 
-<h2 style="text-align:center;">👋🏻👨🏻‍💻 Hi, I'm Luis Palomino Morón - @LuisPM24</h2>
-<p align="center">
-  <img src="./assets/banner.jpeg" alt="Banner" width="100%" style="text-align:center;">
-</p>
+***Programmer Analyst***
 
-Hi, I'm Luis — a **Web Developer** currently studying **at 42 Málaga**, and pursuing a degree in **Computer Engineering at UOC University**.
+I'm a Programmer Analyst, a Computer Engineering Student from [UOC University](https://www.uoc.edu) and, also, a Student from [42 Málaga](https://www.42malaga.com/).
 
-I love coding in **C**, **PHP**, and **PowerShell**. Right now, I'm also learning **python**
+<img src="https://skillicons.dev/icons?i=c,python,php,laravel,html,css,javascript,powershell,bash&theme=dark"/>
 
-You will probably notice the **same projects with different dates from 42 Campus**. It's because, in 2024, I started my journey through 42 Campus, but I ended up quitting. However, I decided to try again and try to finish the Common Core.
+<div align="center">
 
-I love play rol videogames, and history and fantasy books, such as:
-- 📚 Books from **Brandon Sanderson** or **Simon Scarrow**
-- 🎮 Videogames like **Baldur's Gate III** or **Monster Hunter saga**
+## Proyects
+
+<div align="left">
+
+These are some of my most important proyects:
+
+- [`Libft`](https://github.com/LuisPM24/libft_2026): A C library that contains a lot of useful functions.
+- [`Minishell`](https://github.com/LuisPM24/minishell): This proyect has been done by me and my partner [Marco](https://github.com/Marco-sins). It consist on our own terminal that executes any order, redirection or pipe.
+- [`Push Swap`](https://github.com/LuisPM24/push_swap): This proyect has been done by me and my partner [Susana](https://github.com/sucamchi-lab). It's an number sorter algorithm. It recives an amount of integer numbers and sorts them from smaller to bigger.
+
+<div align="center">
+
+## Get in Touch
 
 <br>
 
-## 🧭 What I'm Working On
-Right now, I'm focusing on 42 projects, Computer Engineering proyects and some personal proyects.
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-palomino-moron/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lpalominomoron@gmail.com)
 
-I'm, also, working on a personal web page. You will probably know more about this if you check my LinkedIn page.
 
-<br>
+#
 
-## 📫 Get in Touch
-You can contact me via LinkedIn: https://www.linkedin.com/in/luis-palomino-moron/
+<img src="https://komarev.com/ghpvc/?username=LuisPM24&label=Profile%20views&color=2FBA97&style=for-the-badge&logo=star" alt="LuisPM24"/>
+<a href="https://github.com/sucamchi-lab">
+  <img src="https://img.shields.io/badge/GitHub-luispm24-2FBA97?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+![42](https://img.shields.io/badge/-42-black?style=for-the-badge&logo=42&logoColor=white)
