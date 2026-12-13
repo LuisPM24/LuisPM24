@@ -45,13 +45,15 @@ I'm a Programmer Analyst, a Computer Engineering student at [UOC University](htt
 </div>
 
 <h2 align="center">GitHub Statistics</h2>
+
 <div align="center">
 
-  <img height="170" align="center" alt="GitHub Statistics" src="https://github-stats-extended.vercel.app/api?username=LuisPM24&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=2FBA97&text_color=c9d1d9&icon_color=2FBA97&border_color=2FBA97&hide_border=false"/>
+  <img width="48%" align="center" alt="GitHub Statistics" src="https://github-stats-extended.vercel.app/api?username=LuisPM24&show_icons=true&include_all_commits=true&card_width=462&line_height=20&bg_color=0d1117&title_color=2FBA97&text_color=c9d1d9&icon_color=2FBA97&border_color=2FBA97&hide_border=false"/>
 
-  <img height="170" align="center" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LuisPM24&layout=compact&langs_count=8&card_width=335&bg_color=0d1117&title_color=2FBA97&text_color=c9d1d9&border_color=2FBA97&hide_border=false"/>
+  <img width="48%" align="center" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LuisPM24&layout=compact&langs_count=8&card_width=392&bg_color=0d1117&title_color=2FBA97&text_color=c9d1d9&border_color=2FBA97&hide_border=false"/>
 
 </div>
+
 
 ## Get in Touch
 
